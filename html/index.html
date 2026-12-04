@@ -26,48 +26,37 @@
 
     <link rel="stylesheet" href="../css/index.css" id="styles" />
     <link rel="stylesheet" href="../css/login.css" id="styles" />
+    <link rel="stylesheet" href="../css/flightgo-refresh.css" />
   </head>
   <body>
-    <header>
-      <nav class="navbar navbar-expand-lg">
-        <div class="container">
-          <a class="navbar-brand" href="./index.html">
-            <img src="../assets/image 15.svg" alt="" />
-          </a>
-
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarMenu"
-          >
-            <i class="fa-solid fa-bars"></i>
-          </button>
-
-          <div class="collapse navbar-collapse" id="navbarMenu">
-            <div class="navbar-nav mx-auto">
-              <a class="nav-link" href="index.html">Home</a>
-              <a class="nav-link" href="destination.html">Destinations</a>
-              <a class="nav-link" href="offers.html">Offers</a>
-              <a class="nav-link" href="profile.html">Profile</a>
-              <a class="nav-link" href="contact.html">Contact Us</a>
-            </div>
-
-            <div class="d-flex align-items-center gap-2">
-              <button id="auth-btn" type="button" class="login-btn">
-                Login
-              </button>
-              <button id="theme-toggle" type="button">
-                <i class="fa-solid fa-moon"></i>
-              </button>
-            </div>
-          </div>
+    <header class="site-header">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" aria-label="FlightGo home">
+        <img src="../assets/image 15.svg" alt="FlightGo" />
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <div class="navbar-nav mx-auto">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="destination.html">Destinations</a>
+          <a class="nav-link" href="offers.html">Offers</a>
+          <a class="nav-link" href="profile.html">Profile</a>
+          <a class="nav-link" href="contact.html">Contact</a>
         </div>
-      </nav>
-    </header>
+        <div class="nav-actions">
+          <button id="auth-btn" type="button" class="login-btn">Login</button>
+          <button id="theme-toggle" type="button" aria-label="Switch to dark mode"><i class="fa-solid fa-moon"></i></button>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
     <section class="hero-1 d-flex flex-column mb-5">
       <div class="text-center txt">
-        <h1 class="">Fly with Excellence</h1>
+        <h1 class="">Find your next flight</h1>
         <p class="">
           Experience world-class service and comfort with Garuda Indonesia. Your
           journey to extraordinary destinations begins here.
@@ -116,7 +105,7 @@
 
     <section class="hero-2 d-flex flex-column mb-5 p-5">
       <div class="w-100 d-flex flex-column align-items-center">
-        <h1 class="fs-1 hlinear">Why Choose Flyra</h1>
+        <h1 class="fs-1 hlinear">Why Choose FlightGo</h1>
         <p class="fs-5 text-secondary">
           Discover the exceptional services that make us Indonesia's flagship
           carrier and one of the world's leading airlines.
@@ -262,7 +251,7 @@
               </svg>
             </div>
             <div class="card-body">
-              <h5 class="card-title">GarudaMiles</h5>
+              <h5 class="card-title">FlightGo Rewards</h5>
               <p class="card-text text-secondary">
                 Earn and redeem miles with our comprehensive loyalty program for
                 exclusive.
@@ -289,7 +278,7 @@
         <img src="../images/home/img2.jpg" class="img" />
       </div>
       <div class="p-5 mt-1 mt-lg-5">
-        <h2 class="text-success fs-1">About Flyra</h2>
+        <h2 class="text-success fs-1">About FlightGo</h2>
         <p class="text-secondary mb-5">
           As Indonesia's flag carrier, Garuda Indonesia has been connecting the
           archipelago to the world for over seven decades. We take pride in
@@ -455,7 +444,7 @@
           </div>
         </div>
         <div class="footer-bottom">
-          <p>&copy; 2026 Team1. All rights reserved.</p>
+          <p>&copy; 2026 FlightGo. All rights reserved.</p>
           <div class="footer-policy">
             <a href="#">Privacy Policy</a>
             <a href="#">Terms of Service</a>
