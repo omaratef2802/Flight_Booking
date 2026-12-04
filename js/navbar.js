@@ -1,36 +1,66 @@
 const authBtn = document.getElementById("auth-btn");
-const profile = document.getElementsByClassName("nav-link")[3];
-const isLoggedIn = Boolean(localStorage.getItem("flightBookingToken"));
+const profileLink = document.querySelector('.navbar-nav a[href="profile.html"]');
+const themeToggle = document.getElementById("theme-toggle");
+
+function syncNavigation() {
+  const isLoggedIn = Boolean(localStorage.getItem("flightBookingToken"));
+
+  if (authBtn) {
+    authBtn.textContent = isLoggedIn ? "Logout" : "Login";
+    authBtn.classList.toggle("is-logout", isLoggedIn);
+    authBtn.setAttribute("aria-label", isLoggedIn ? "Log out" : "Log in");
+  }
+
+  if (profileLink) {
+    profileLink.hidden = !isLoggedIn;
+  }
+}
+
 if (authBtn) {
-  authBtn.textContent = isLoggedIn ? "Logout" : "Login";
-  if (isLoggedIn) {
-    authBtn.style.backgroundColor = "#e70c0c";
-    authBtn.style.color = "white";
-    if (profile) profile.style.display = "inline-block";
-  } else if (profile) profile.style.display = "none";
   authBtn.addEventListener("click", () => {
     if (localStorage.getItem("flightBookingToken")) {
       localStorage.removeItem("flightBookingToken");
       localStorage.removeItem("currentUser");
-      location.reload();
-    } else {
-      location.href = `login.html?returnUrl=${encodeURIComponent(location.href)}`;
+      window.location.href = "index.html";
+      return;
     }
+
+    window.location.href = `login.html?returnUrl=${encodeURIComponent(window.location.href)}`;
   });
 }
-const themeToggle = document.getElementById("theme-toggle");
+
 if (themeToggle) {
   const themeIcon = themeToggle.querySelector("i");
-  if (localStorage.getItem("theme") === "dark") {
-    document.body.classList.add("dark-mode");
-    themeIcon?.classList.replace("fa-moon", "fa-sun");
+  const savedTheme = localStorage.getItem("theme");
+  const prefersDark = window.matchMedia?.("(prefers-color-scheme: dark)").matches;
+
+  function applyTheme(isDark) {
+    document.body.classList.toggle("dark-mode", isDark);
+    themeIcon?.classList.toggle("fa-moon", !isDark);
+    themeIcon?.classList.toggle("fa-sun", isDark);
+    themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
   }
+
+  applyTheme(savedTheme ? savedTheme === "dark" : Boolean(prefersDark));
+
   themeToggle.addEventListener("click", () => {
-    document.body.classList.toggle("dark-mode");
-    const dark = document.body.classList.contains("dark-mode");
-    localStorage.setItem("theme", dark ? "dark" : "light");
-    themeIcon?.classList.toggle("fa-moon", !dark);
-    themeIcon?.classList.toggle("fa-sun", dark);
+    const isDark = !document.body.classList.contains("dark-mode");
+    applyTheme(isDark);
+    localStorage.setItem("theme", isDark ? "dark" : "light");
   });
 }
-document.addEventListener("DOMContentLoaded", () => document.body.classList.add("page-ready"));
+
+const currentPage = window.location.pathname.split("/").pop() || "index.html";
+document.querySelectorAll(".navbar-nav .nav-link").forEach((link) => {
+  const linkPage = link.getAttribute("href")?.split("/").pop();
+  if (linkPage === currentPage) {
+    link.classList.add("active");
+    link.setAttribute("aria-current", "page");
+  }
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+  document.body.classList.add("page-ready");
+  syncNavigation();
+});
+syncNavigation();
