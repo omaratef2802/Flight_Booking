@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="68" viewBox="0 0 260 68" role="img" aria-labelledby="title">
+  <title id="title">FlightGo</title>
+  <defs>
+    <linearGradient id="flightgo-mark" x1="5" y1="5" x2="59" y2="59" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B9AA4"/>
+      <stop offset="1" stop-color="#075D69"/>
+    </linearGradient>
+  </defs>
+  <circle cx="34" cy="34" r="29" fill="url(#flightgo-mark)"/>
+  <path d="M12 36.5 29.2 31l12.5-14.1c1.1-1.2 3.1-.1 2.6 1.5l-4.7 15.1 12.7 7.3c1.4.8.7 2.9-.9 2.9l-16.4-1.1-8.4 8.3c-1.1 1.1-2.9.1-2.5-1.4l2.1-8.2-13.6-2.4c-1.7-.3-1.9-2.5-.6-3.1Z" fill="#fff"/>
+  <path d="M16 52c5.1 5.2 12.1 8.4 19 8.4" fill="none" stroke="#A8E8E8" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="76" y="43" fill="#14263D" font-family="Manrope, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-1.2">Flight<tspan fill="#087F8C">Go</tspan></text>
+  <text x="78" y="57" fill="#66758A" font-family="Arial, sans-serif" font-size="8.5" font-weight="700" letter-spacing="2.4">FLY SMARTER</text>
+</svg>
