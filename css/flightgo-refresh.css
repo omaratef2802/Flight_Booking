@@ -352,3 +352,13 @@ body.dark-mode .payment-total-values { color: var(--fg-primary) !important; }
   .flight-card .line { flex: 1; min-width: 20px; }
   .flight-card .view-details { width: 100%; }
 }
+
+.footer-brand { display: inline-flex; align-items: center; margin-bottom: 16px; }
+.footer-brand img { display: block; width: 188px; height: auto; filter: brightness(0) invert(1); }
+footer .social-icons a { display: inline-grid; place-items: center; width: 38px; height: 38px; margin-right: 7px; border: 1px solid rgba(255,255,255,.2); border-radius: 50%; background: rgba(255,255,255,.06); }
+footer .social-icons a:hover { background: rgba(115,210,211,.16); border-color: #73d2d3; }
+.order-summary { border-radius: 20px !important; background: var(--fg-surface) !important; border: 1px solid var(--fg-border) !important; box-shadow: var(--fg-shadow) !important; }
+.confirm-btn { border-radius: 13px !important; background: var(--fg-primary) !important; font-weight: 800 !important; }
+.confirm-btn:hover { background: var(--fg-primary-dark) !important; transform: translateY(-1px); }
+.payment_method > p, .passenger-infor > p { color: var(--fg-ink) !important; font-family: 'Manrope',sans-serif; font-weight: 800 !important; }
+.card-one input:checked + label, .card-two input:checked + label, .card-three input:checked + label { border-color: var(--fg-primary) !important; background: var(--fg-soft) !important; color: var(--fg-ink) !important; }
