@@ -282,3 +282,28 @@ body.dark-mode .payment-total-values { color: var(--fg-primary) !important; }
   .payment-info { margin-top: 22px; padding: 0 14px; }
   .offers-container, .flights-container { padding: 0 14px; }
 }
+
+
+/* Small finishing touches for the flight search and page layouts */
+.hero-1 form { position: relative; }
+.hero-1 form #toErr, .hero-1 form #dateErr {
+  position: absolute;
+  bottom: -25px;
+  color: #ffd1d1 !important;
+  font-size: .78rem;
+  font-weight: 700;
+}
+.hero-1 form #toErr { left: 24%; }
+.hero-1 form #dateErr { left: 62%; }
+@media (max-width: 991px) {
+  .hero-1 form #toErr { left: 2%; bottom: -22px; }
+  .hero-1 form #dateErr { left: 52%; bottom: -22px; }
+}
+@media (max-width: 640px) {
+  .hero-1 form #toErr, .hero-1 form #dateErr {
+    position: static;
+    color: #b42318 !important;
+    display: block;
+  }
+}
+.nav-link[hidden] { display: none !important; }
