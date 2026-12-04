@@ -307,3 +307,48 @@ body.dark-mode .payment-total-values { color: var(--fg-primary) !important; }
   }
 }
 .nav-link[hidden] { display: none !important; }
+
+
+/* Destination discovery page uses a calm editorial heading, not the home hero */
+.destinations-page .hero-1 {
+  min-height: 0;
+  margin: 0 !important;
+  padding: 56px clamp(18px, 6vw, 90px) 64px !important;
+  border-radius: 0;
+  background: var(--fg-bg) !important;
+  justify-content: flex-start !important;
+}
+.destinations-page .hero-1 .hlinear {
+  color: var(--fg-ink) !important;
+  text-shadow: none !important;
+}
+.destinations-page .hero-1 p { color: var(--fg-muted) !important; text-shadow: none; }
+.destinations-page .dfilters { background: var(--fg-surface); border: 1px solid var(--fg-border); border-radius: 18px; box-shadow: var(--fg-shadow); }
+.content { max-width: 1280px; margin: 0 auto; padding: 28px 18px 70px !important; }
+.filters { border: 1px solid var(--fg-border) !important; border-radius: 20px !important; background: var(--fg-surface) !important; box-shadow: var(--fg-shadow) !important; }
+.flights-section { min-width: 0; margin-left: 0 !important; padding: 0 8px !important; }
+.flights-section > .d-flex:first-child { align-items: center; gap: 14px; margin-bottom: 12px; }
+.flights-section > .d-flex:first-child p { margin: 0; color: var(--fg-ink); font-weight: 800; }
+.flight-card { border: 1px solid var(--fg-border) !important; border-radius: 20px !important; background: var(--fg-surface) !important; box-shadow: var(--fg-shadow) !important; padding: 22px !important; }
+.flight-card:hover { border-color: rgba(8,127,140,.35) !important; }
+.flight-card .Airline-name { color: var(--fg-ink) !important; font-weight: 800; }
+.flight-card .stops, .flight-card .from, .flight-card .to, .flight-card .duration { color: var(--fg-muted) !important; }
+.flight-card .price { color: var(--fg-primary) !important; font-family: 'Manrope',sans-serif; }
+.flight-card .line { background: var(--fg-border) !important; }
+.flight-card .view-details { border: 0; border-radius: 11px; padding: 10px 16px; background: var(--fg-primary) !important; font-weight: 800; }
+.flight-card .view-details:hover { background: var(--fg-primary-dark) !important; }
+.empty-state { padding: 52px 22px !important; border: 1px dashed var(--fg-border); border-radius: 20px; background: var(--fg-surface); color: var(--fg-muted); }
+.empty-state h2 { color: var(--fg-ink); font-size: 1.25rem; }
+.contact { gap: 24px; }
+.contact .info, .contact .form { border: 1px solid var(--fg-border); border-radius: 20px; background: var(--fg-surface); box-shadow: var(--fg-shadow); padding: 28px; }
+.contact .form form { width: 100%; padding: 0; border: 0; box-shadow: none; background: transparent; }
+.contact .form input, .contact .form textarea { width: 100%; padding: 13px 15px; margin-bottom: 14px; border: 1px solid var(--fg-border); border-radius: 12px; background: var(--fg-bg); color: var(--fg-ink); }
+.contact .form button { border: 0; border-radius: 12px; padding: 12px 20px; background: var(--fg-primary); color: white; font-weight: 800; }
+@media (max-width: 767px) {
+  .content { padding: 18px 12px 50px !important; }
+  .flights-section { width: 100%; }
+  .flight-card { padding: 16px !important; }
+  .flight-card .down { flex-wrap: wrap; row-gap: 14px !important; }
+  .flight-card .line { flex: 1; min-width: 20px; }
+  .flight-card .view-details { width: 100%; }
+}
