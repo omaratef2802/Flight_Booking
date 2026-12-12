@@ -32,7 +32,7 @@ const finalTotal = document.querySelector(".final-total");
       <div class="step-one"><p>Check-in</p><span>${flight.checkIn}</span></div>
       <div class="step-one"><p>Travel Requirements</p><span>${flight.travelRequirements}</span></div>`;
     finalTotal.innerHTML = `<div class="total"><p>Total Price</p><span>${flight.fare.total}</span></div>
-      <div class="continue-booking"><button><a href="../html/payment.html?id=${flight.id}">Continue to Booking</a><i class="fa-solid fa-arrow-trend-up"></i></button></div>`;
+      <div class="continue-booking"><button><a href="../html/payment.php?id=${flight.id}">Continue to Booking</a><i class="fa-solid fa-arrow-trend-up"></i></button></div>`;
   } catch (error) {
     flightDetails.innerHTML = `<p class="text-danger">${error.message}</p>`;
   }
